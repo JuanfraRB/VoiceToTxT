@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/lib_nav_graph"
+    app:startDestination="@id/splashFragment">
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.plantilla.lib.fragments.SplashFragment"
+        android:label="Splash"
+        tools:layout="@layout/lib_fragment_splash" >
+        <action
+            android:id="@+id/action_splashFragment_to_aboutFragment"
+            app:destination="@id/aboutFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.plantilla.lib.fragments.AboutFragment"
+        android:label="About"
+        tools:layout="@layout/lib_fragment_about" />
+</navigation>

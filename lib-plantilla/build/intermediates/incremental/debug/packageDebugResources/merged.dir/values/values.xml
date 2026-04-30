@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_about_app_description">Esta es una aplicación desarrollada como proyecto personal.</string>
+    <string name="lib_app_name">Mi App</string>
+    <string name="lib_author_label">Desarrollado por %1$s</string>
+    <string name="lib_button_continue">Continuar</string>
+    <string name="lib_contact_email">JuanfraRB@outlook.es</string>
+    <string name="lib_developer_name">Juan F. Rodríguez</string>
+    <string name="lib_developer_role">Developer</string>
+    <string name="lib_disclaimer_info"><b>\u2022 Proyecto Personal:</b> Este es un proyecto de aprendizaje.\n\n<b>\u2022 Uso Bajo Tu Responsabilidad:</b> El desarrollador no se hace responsable de cualquier daño surgido de su funcionamiento.</string>
+    <string name="lib_email_subject">Contacto desde la App</string>
+    <string name="lib_no_email_app">No hay aplicaciones de correo instaladas.</string>
+    <string name="lib_splash_title">Bienvenido</string>
+    <string name="lib_title_about">Sobre esta App</string>
+    <string name="lib_title_contact">Contacto</string>
+    <string name="lib_version_text">Versión 1.0.0</string>
+    <style name="LibCircleAppearance" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
